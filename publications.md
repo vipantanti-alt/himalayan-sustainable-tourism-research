@@ -1,9 +1,10 @@
 # Academic Publications
-
 This page presents the academic publications of Vipan Kumar, covering sustainable tourism, Himalayan and mountain tourism, rural development, tourism management, and related research areas.
+## Journal Articles
 
-## Publications by Year
 
+
+## Publication Details
 ### 2026
 
 
