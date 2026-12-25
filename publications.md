@@ -4,7 +4,7 @@ This page presents the academic publications of Vipan Kumar, covering sustainabl
 
 
 
-## Publication Details
+
 ### 2026
 
 
