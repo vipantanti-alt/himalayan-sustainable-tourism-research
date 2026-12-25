@@ -57,3 +57,6 @@ I welcome academic collaboration, research discussions, and contributions to ope
 
 **Maintained by:** Vipan Kumar  
 **Affiliation:** Central University of Himachal Pradesh, India
+## Research Website
+
+Visit the [Himalayan Sustainable Tourism Research Platform](https://vipantanti-alt.github.io/himalayan-sustainable-tourism-research/).
