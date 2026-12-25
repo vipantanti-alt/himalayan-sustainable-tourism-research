@@ -58,12 +58,3 @@ This list includes the journal articles and book chapters shared for the researc
 6. Nag, A., Kumar, V., Kumar, A., Choudhary, V., & Samya. (2025). Sacred peaks and sustainable practices: Navigating the challenges and opportunities of religious tourism in the Himalayan Mountains. In Challenges, opportunities, and limitations of religious tourism in the next decade (pp. 1–31). Nova Science Publishers, Inc. Full author name for Samya and DOI not supplied.
 
 7. Kumar, A., Nag, A., Kumar, V., & Sharma, P. (2024). Gastronomy tourism in Himachal Pradesh: A sustainable approach to community empowerment and cultural preservation. In Global sustainable practices in gastronomic tourism (pp. 337–352). IGI Global Scientific Publishing. Year requires confirmation: Supplied book page indicated 2025, while the earlier assistant reported 2024. DOI requires confirmation before inclusion: 10.4018/979-8-3693-7096-4.ch020.
-
-## Records Requiring Additional Publication Details
-
-
-- Check the publication year of the Gastronomy tourism in Himachal Pradesh chapter against the publisher's final book record.
-- Add missing page ranges, DOIs, and full author names where available.
-
----
-Please verify each entry against the publisher's final version before using this list as a formal CV or institutional publication record.
