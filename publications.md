@@ -16,6 +16,8 @@ This list includes the journal articles and book chapters shared for the researc
 
 4. Bisht, A., Patial, S., Kamal, V., Kumar, V., Megha, & Thakur, P. (2026). Religious tourism and marketing strategies: A mapping approach. International Journal of Sociology and Social Research, 1(1), 1–11. https://doi.org/10.64823/ijssr.2601001
 
+5. Kumar, V. (2026). Preserving paradise: Implementing a sustainable tourism strategy to safeguard Dharamshala's natural and cultural heritage. International Journal of Scientific Research in Engineering and Management, 10(5), 1–13. https://doi.org/10.55041/IJSREM63140
+
 ### 2025
 
 5. Kumar, A., Nag, A., Sharma, P., Choudhary, V., & Kumar, V. (2025). Digital discovery: e-WOM's influence on attitude and behavioural intention towards adventure destination. *International Research Journal of Multidisciplinary Scope, 6(1), 1157–1167. https://doi.org/10.47857/irjms.2025.v06i01.02338
