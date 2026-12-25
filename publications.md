@@ -30,3 +30,4 @@ This page presents the academic publications of Vipan Kumar, covering sustainabl
 ### 2023
 
 1. Kumar, V. (2023). Role and Contribution of Himachal Pradesh Tourism Development Corporation (HPTDC) to Promote Tourism in Himachal Pradesh. Innovation in Hospitality Industry and Business Development.
+
