@@ -28,6 +28,8 @@ This list includes the journal articles and book chapters shared for the researc
 
 10. Kumar, V., Nag, A., Singh, A., & Kapoor, N. (2025). Evaluating sustainable tourism in the Himalayas: A SWOT analysis of social, economic, and environmental dimensions. Tourism Praxis, 1(1), 164–186.
 
+11. Choudhary, V., Nag, A., Kumar, A., & Kumar, V. (2025). Exploring the influence of socio-demographic factors on tourist motivation: A case study of Ramsar Site Pong Wetland, Himachal Pradesh, India. Indian Journal of Applied Hospitality & Tourism Research, 17, 77–90.
+
 ### 2024
 
 11. Bisht, A., Bansal, P., Kumar, V., & Chandani, N. (2024). The power of diversity and inclusion in the Indian tourism industry: A narrative-based approach. International Journal for Multidisciplinary Research, 6(2), 1–14. https://doi.org/10.36948/ijfmr.2024.v06i02.17269
@@ -56,8 +58,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 ## Records Requiring Additional Publication Details
 
-- Exploring the influence of socio-demographic factors on tourist motivation: A case study of Ramsar Site Pong Wetland, Himachal Pradesh, India (2025). Authors supplied: Vishal Choudhary, Ashish Nag, Anuj Kumar, and Vipan Kumar. Journal, volume, issue, pages, and DOI were not supplied.
-- The Preserving Paradise and Security, sustainability, and South Asia author lists should be checked against the final published PDFs before this file is treated as definitive.
+
 - Check the publication year of the Gastronomy tourism in Himachal Pradesh chapter against the publisher's final book record.
 - Add missing page ranges, DOIs, and full author names where available.
 
