@@ -18,6 +18,8 @@ This list includes the journal articles and book chapters shared for the researc
 
 5. Kumar, V. (2026). Preserving paradise: Implementing a sustainable tourism strategy to safeguard Dharamshala's natural and cultural heritage. International Journal of Scientific Research in Engineering and Management, 10(5), 1–13. https://doi.org/10.55041/IJSREM63140
 
+6. Kumar, V., Sharma, S., Kumar, A., Kumar, A., & Thakur, L. (2026). Security, sustainability, and South Asia: The ripple effects of terrorism on the India–Pakistan tourism industry through the lens of SDGs. NexusSDGs, 3(1), e2027002. https://doi.org/10.31893/sdgs.2027002
+
 ### 2025
 
 5. Kumar, A., Nag, A., Sharma, P., Choudhary, V., & Kumar, V. (2025). Digital discovery: e-WOM's influence on attitude and behavioural intention towards adventure destination. *International Research Journal of Multidisciplinary Scope, 6(1), 1157–1167. https://doi.org/10.47857/irjms.2025.v06i01.02338
