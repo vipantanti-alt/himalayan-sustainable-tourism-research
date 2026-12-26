@@ -1,6 +1,6 @@
 # Himalayan Sustainable Tourism Research
 
-**An Open Academic Research Platform | Sustainable Tourism | Himalayan and Mountain Destinations**
+**An Open Academic Research Platform — Sustainable Tourism — Himalayan and Mountain Destinations**
 
 Welcome to the Himalayan Sustainable Tourism Research platform, maintained by **Vipan Kumar**, PhD Research Scholar in Tourism and Travel Management at the Central University of Himachal Pradesh, India.
 
