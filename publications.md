@@ -25,7 +25,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 6. Mrigendra, R., Kumar, V., & Nag, A. (2025). A Himalayan wilderness on a plate: Chamīḍu (चमीडु), the hidden monsoon bread of Barot Valley. Himalayan Tourism, 2(3), 30–31.
 
-8. Sharma, S., & Kumar, V. (2025). Himalayan rural tourism: A year-round economic catalyst for local communities. Himalayan Tourism, 2(1). Pages and DOI not supplied.
+8. Sharma, S., & Kumar, V. (2025). Himalayan rural tourism: A year-round economic catalyst for local communities. Himalayan Tourism, 2(1). 
 
 9. Kumar, N., Kumar, V., Nag, A., Kumar, S., & Kapoor, N. (2025). Sustainable tourism in Himachal: Unveiling hidden destinations to mitigate over-tourism. Tourism Praxis, 1 (2), 1–34. 
 
@@ -37,7 +37,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 11. Bisht, A., Bansal, P., Kumar, V., & Chandani, N. (2024). The power of diversity and inclusion in the Indian tourism industry: A narrative-based approach. International Journal for Multidisciplinary Research, 6(2), 1–14. https://doi.org/10.36948/ijfmr.2024.v06i02.17269
 
-12. Kumar, V., & Nag, A. (2024). Uncharted Himalayas: Discovering hidden destinations to ease over-tourism. Himalayan Tourism, 1 (1). Pages and DOI not supplied.
+12. Kumar, V., & Nag, A. (2024). Uncharted Himalayas: Discovering hidden destinations to ease over-tourism. Himalayan Tourism, 1 (1). 
 
 ## Book Chapters
 
@@ -53,7 +53,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 4. Nag, A., Kumar, V., Sood, E., & Kapoor, N. (2025). The revolutionary power of virtual tourism and metaverse innovation for a better tourism world. In Tourism entrepreneurship and the metaverse: Opportunities and strategies for growth in the digital sphere (pp. 245–273). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-96299-8_10
 
-5. Nag, A., Kumar, V., Kumar, U., Megha, Sharma, R., & Choudhary, V. (2025). Managing tourism growth in Himachal Pradesh: Insights from Doxey's Irritation Index. In The tourism experience from the perspective of tourists, host community, and industry (Vol. 2, Chapter 9). Exper.Turs, Tourist Experience Research Group, University of A Coruña, Spain. Page range and DOI not supplied.
+5. Nag, A., Kumar, V., Kumar, U., Megha, Sharma, R., & Choudhary, V. (2025). Managing tourism growth in Himachal Pradesh: Insights from Doxey's Irritation Index. In The tourism experience from the perspective of tourists, host community, and industry (Vol. 2, Chapter 9). Exper.Turs, Tourist Experience Research Group, University of A Coruña, Spain.
 
 6. Nag, A., Kumar, V., Kumar, A., Choudhary, V., & Samya. (2025). Sacred peaks and sustainable practices: Navigating the challenges and opportunities of religious tourism in the Himalayan Mountains. In Challenges, opportunities, and limitations of religious tourism in the next decade (pp. 1–31). Nova Science Publishers, Inc. 
 
