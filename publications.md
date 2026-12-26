@@ -27,7 +27,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 8. Sharma, S., & Kumar, V. (2025). Himalayan rural tourism: A year-round economic catalyst for local communities. Himalayan Tourism, 2(1). Pages and DOI not supplied.
 
-9. Kumar, N., Kumar, V., Nag, A., Kumar, S., & Kapoor, N. (2025). Sustainable tourism in Himachal: Unveiling hidden destinations to mitigate over-tourism. Tourism Praxis, 1*(2), 1–34. Author initials require confirmation.
+9. Kumar, N., Kumar, V., Nag, A., Kumar, S., & Kapoor, N. (2025). Sustainable tourism in Himachal: Unveiling hidden destinations to mitigate over-tourism. Tourism Praxis, 1 (2), 1–34. 
 
 10. Kumar, V., Nag, A., Singh, A., & Kapoor, N. (2025). Evaluating sustainable tourism in the Himalayas: A SWOT analysis of social, economic, and environmental dimensions. Tourism Praxis, 1(1), 164–186.
 
@@ -37,7 +37,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 11. Bisht, A., Bansal, P., Kumar, V., & Chandani, N. (2024). The power of diversity and inclusion in the Indian tourism industry: A narrative-based approach. International Journal for Multidisciplinary Research, 6(2), 1–14. https://doi.org/10.36948/ijfmr.2024.v06i02.17269
 
-12. Kumar, V., & Nag, A. (2024). Uncharted Himalayas: Discovering hidden destinations to ease over-tourism. *Himalayan Tourism, 1*(1). Pages and DOI not supplied.
+12. Kumar, V., & Nag, A. (2024). Uncharted Himalayas: Discovering hidden destinations to ease over-tourism. Himalayan Tourism, 1 (1). Pages and DOI not supplied.
 
 ## Book Chapters
 
@@ -55,6 +55,6 @@ This list includes the journal articles and book chapters shared for the researc
 
 5. Nag, A., Kumar, V., Kumar, U., Megha, Sharma, R., & Choudhary, V. (2025). Managing tourism growth in Himachal Pradesh: Insights from Doxey's Irritation Index. In The tourism experience from the perspective of tourists, host community, and industry (Vol. 2, Chapter 9). Exper.Turs, Tourist Experience Research Group, University of A Coruña, Spain. Page range and DOI not supplied.
 
-6. Nag, A., Kumar, V., Kumar, A., Choudhary, V., & Samya. (2025). Sacred peaks and sustainable practices: Navigating the challenges and opportunities of religious tourism in the Himalayan Mountains. In Challenges, opportunities, and limitations of religious tourism in the next decade (pp. 1–31). Nova Science Publishers, Inc. Full author name for Samya and DOI not supplied.
+6. Nag, A., Kumar, V., Kumar, A., Choudhary, V., & Samya. (2025). Sacred peaks and sustainable practices: Navigating the challenges and opportunities of religious tourism in the Himalayan Mountains. In Challenges, opportunities, and limitations of religious tourism in the next decade (pp. 1–31). Nova Science Publishers, Inc. 
 
 7. Kumar, A., Nag, A., Kumar, V., & Sharma, P. (2024). Gastronomy tourism in Himachal Pradesh: A sustainable approach to community empowerment and cultural preservation. In Global sustainable practices in gastronomic tourism (pp. 337–352). IGI Global Scientific Publishing. Year requires confirmation: Supplied book page indicated 2025, while the earlier assistant reported 2024. DOI requires confirmation before inclusion: 10.4018/979-8-3693-7096-4.ch020.
