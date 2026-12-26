@@ -21,7 +21,7 @@ This list includes the journal articles and book chapters shared for the researc
 
 ### 2025
 
-5. Kumar, A., Nag, A., Sharma, P., Choudhary, V., & Kumar, V. (2025). Digital discovery: e-WOM's influence on attitude and behavioural intention towards adventure destination. *International Research Journal of Multidisciplinary Scope, 6(1), 1157–1167. https://doi.org/10.47857/irjms.2025.v06i01.02338
+5. Kumar, A., Nag, A., Sharma, P., Choudhary, V., & Kumar, V. (2025). Digital discovery: e-WOM's influence on attitude and behavioural intention towards adventure destination. International Research Journal of Multidisciplinary Scope, 6(1), 1157–1167. https://doi.org/10.47857/irjms.2025.v06i01.02338
 
 6. Mrigendra, R., Kumar, V., & Nag, A. (2025). A Himalayan wilderness on a plate: Chamīḍu (चमीडु), the hidden monsoon bread of Barot Valley. Himalayan Tourism, 2(3), 30–31.
 
